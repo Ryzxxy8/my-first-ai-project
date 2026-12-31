@@ -6,7 +6,6 @@ import ast
 import math
 import operator
 
-
 _BINARY_OPERATORS = {
     ast.Add: operator.add,
     ast.Sub: operator.sub,
